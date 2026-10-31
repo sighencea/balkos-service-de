@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt | Balkos Service</title>
+<meta name="description" content="Kontaktieren Sie Balkos Industrieservice Germany GmbH in Burghausen: Telefon +49 8677 669 50 70, E-Mail info@balkos-service.de.">
+<link rel="canonical" href="https://www.balkos-service.de/kontakt/">
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/ibm-plex-sans-700-latin.woff2" crossorigin>
+<link rel="stylesheet" href="/css/styles.css">
+<script src="/js/include.js" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Balkos Service">
+<meta property="og:title" content="Kontakt | Balkos Service">
+<meta property="og:description" content="Kontaktieren Sie Balkos Industrieservice Germany GmbH in Burghausen: Telefon +49 8677 669 50 70, E-Mail info@balkos-service.de.">
+<meta property="og:url" content="https://www.balkos-service.de/kontakt/">
+<meta property="og:image" content="https://www.balkos-service.de/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/js/forms.js" defer></script>
+</head>
+<body>
+<div data-include="/partials/nav.html" data-active="kontakt"></div>
+<main>
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Startseite</a> &nbsp;/&nbsp; <span class="current">Kontakt</span></nav>
+      <h1>Kontaktieren Sie uns!</h1>
+      <p class="lead">Unser Service bearbeitet Ihre Anfrage schnell und kompetent, ob Personalbedarf, Projektanfrage oder Bewerbung.</p>
+    </div>
+  </section>
+
+  <section class="section" style="border-bottom:none;">
+    <div class="container" style="display:grid;grid-template-columns:1.4fr 1fr;gap:64px;align-items:start;" data-contact-grid>
+      <!-- FORM -->
+      <div data-form-wrap>
+        <div class="eyebrow" style="margin-bottom:26px;">Ihre Anfrage</div>
+
+        <!-- action: set to the Formspree endpoint of the form that delivers to info@balkos-service.de -->
+        <form data-contact-form action="" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="Neue Anfrage über balkos-service.de">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
+          <div class="form-grid-2">
+            <div class="field"><label for="f-name">Name *</label><input id="f-name" type="text" name="name" required autocomplete="name" placeholder="Vor- und Nachname"></div>
+            <div class="field"><label for="f-company">Firma</label><input id="f-company" type="text" name="company" autocomplete="organization" placeholder="Firmenname"></div>
+            <div class="field"><label for="f-email">E-Mail *</label><input id="f-email" type="email" name="email" required autocomplete="email" placeholder="name@firma.de"></div>
+            <div class="field"><label for="f-phone">Telefon</label><input id="f-phone" type="tel" name="phone" autocomplete="tel" placeholder="+49 ..."></div>
+          </div>
+          <div class="field"><label for="f-topic">Anliegen</label>
+            <select id="f-topic" name="topic">
+              <option>Personalleasing</option>
+              <option>Instandhaltung</option>
+              <option>Rohrleitungsbau und Fertigung</option>
+              <option>Shutdown</option>
+              <option>Zertifikate / Nachweise anfordern</option>
+              <option>Bewerbung</option>
+              <option>Sonstiges</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-message">Nachricht *</label><textarea id="f-message" rows="6" name="message" required placeholder="Umfang, Einsatzort, Zeitraum und besondere Anforderungen, bei Bewerbungen Ihre Qualifikation."></textarea></div>
+          <p class="form-note">Mit dem Absenden werden Ihre Angaben zur Bearbeitung Ihrer Anfrage verarbeitet. Details finden Sie in unserer <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+          <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary"><span data-label>Anfrage senden</span> <span class="arrow">→</span></button>
+            <span style="font-size:12.5px;color:var(--faint);">* Pflichtfelder</span>
+          </div>
+        </form>
+
+        <!-- confirmation -->
+        <div data-confirm hidden style="border:1px solid var(--border-card);border-top:3px solid var(--accent);padding:40px;background:var(--gray2);">
+          <div class="mono" style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);">Anfrage erhalten</div>
+          <h3 style="font-size:24px;font-weight:600;color:var(--navy);margin:14px 0 10px;">Vielen Dank, wir melden uns</h3>
+          <p style="font-size:15px;color:var(--muted);line-height:1.6;margin:0 0 24px;">Ihre Nachricht ist bei uns eingegangen. Wir melden uns so schnell wie möglich bei Ihnen.</p>
+          <button type="button" class="btn btn-navy btn-sm" data-reset>Weitere Anfrage senden</button>
+        </div>
+      </div>
+
+      <!-- CONTACT INFO -->
+      <div>
+        <div style="border:1px solid var(--border-card);">
+          <div style="background:var(--navy);padding:24px 26px;"><div class="mono" style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--mono-navy);">Direkter Kontakt</div></div>
+          <div style="padding:24px 26px;border-bottom:1px solid var(--border-faint);"><div class="mono" style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);">Telefon</div><div class="mono" style="font-size:15px;color:var(--navy);margin-top:7px;"><a href="tel:+4986776695070" style="color:var(--navy);text-decoration:none;">+49 8677 669 50 70</a></div></div>
+          <div style="padding:24px 26px;border-bottom:1px solid var(--border-faint);"><div class="mono" style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);">E-Mail</div><div class="mono" style="font-size:15px;color:var(--navy);margin-top:7px;"><a href="mailto:info@balkos-service.de" style="color:var(--navy);text-decoration:none;">info@balkos-service.de</a></div></div>
+          <div style="padding:24px 26px;"><div class="mono" style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);">Adresse</div><address style="font-style:normal;font-size:14.5px;color:var(--navy);margin-top:7px;line-height:1.7;">Balkos Industrieservice Germany GmbH<br>Leibnizstraße 52<br>84489 Burghausen<br>Deutschland</address></div>
+        </div>
+        <div style="border:1px solid var(--border-card);border-top:none;background:var(--gray2);padding:24px 26px;">
+          <div class="mono" style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-bottom:12px;">Firmendaten</div>
+          <div style="display:flex;flex-direction:column;gap:9px;font-size:13px;">
+            <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:var(--muted);">Registergericht</span><span class="mono" style="color:var(--navy);text-align:right;">AG Traunstein</span></div>
+            <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:var(--muted);">Registernummer</span><span class="mono" style="color:var(--navy);">HRB 30435</span></div>
+            <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:var(--muted);">USt-IdNr.</span><span class="mono" style="color:var(--navy);">DE349975375</span></div>
+            <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:var(--muted);">Geschäftsführer</span><span style="color:var(--navy);text-align:right;">Liviu-Alin Pop</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<div data-include="/partials/footer.html"></div>
+</body>
+</html>
