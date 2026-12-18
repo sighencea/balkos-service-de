@@ -44,9 +44,8 @@
       <div data-form-wrap>
         <div class="eyebrow" style="margin-bottom:26px;">Ihre Anfrage</div>
 
-        <!-- action: set to the Formspree endpoint of the form that delivers to info@balkos-service.de -->
-        <form data-contact-form action="" method="POST" novalidate>
-          <input type="hidden" name="_subject" value="Neue Anfrage über balkos-service.de">
+        <!-- action: PHP mail handler from server/formular/, deployed on the one.com webspace -->
+        <form data-contact-form action="https://formular.balkos-service.de/" method="POST" novalidate>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
           <div class="form-grid-2">
             <div class="field"><label for="f-name">Name *</label><input id="f-name" type="text" name="name" required autocomplete="name" placeholder="Vor- und Nachname"></div>

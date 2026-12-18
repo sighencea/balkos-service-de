@@ -32,7 +32,8 @@ impressum/  datenschutz/  404.html
 partials/   nav.html, footer.html     ← single-source header/footer
 css/        styles.css (+ fonts.css)   ← design tokens as CSS variables
 js/         include.js  ← loads partials, active nav, mobile menu, back-to-top
-            forms.js    ← contact form → Formspree → confirmation panel
+            forms.js    ← contact form → mail endpoint → confirmation panel
+server/     formular/index.php  ← PHP mail handler, deployed on the one.com webspace (not on Pages)
 assets/     img/ (logo.svg, logo-footer.svg, photos, favicons, og-image)
             fonts/ (self-hosted IBM Plex), docs/ (certificate PDFs)
 CNAME, .nojekyll, robots.txt, sitemap.xml
@@ -47,10 +48,29 @@ Header/footer are included on every page via
 
 ## Contact form
 
-`kontakt/index.html` posts to Formspree. Set the form's `action` to the endpoint
-of a Formspree form that delivers to `info@balkos-service.de`
-(e.g. `https://formspree.io/f/xxxxxxx`). Without an action, the form shows an
-error with the email address instead of pretending to send.
+GitHub Pages is static and cannot send mail, so `kontakt/index.html` posts
+(via `js/forms.js`) to a small PHP handler on the one.com webspace at
+`https://formular.balkos-service.de/`. The handler is `server/formular/index.php`;
+it is versioned here but must be uploaded to one.com by hand, it does nothing on
+Pages. Without a form `action`, the form shows an error with the email address
+instead of pretending to send.
+
+Setup on one.com (one-time):
+
+1. Create the subdomain `formular.balkos-service.de` in the one.com control panel
+   and point it to a webspace folder (e.g. `/formular`). Enable HTTPS for it.
+2. Upload `server/formular/index.php` into that folder as `index.php`.
+3. Create the mailbox `noreply@balkos-service.de` in one.com and select it as the
+   subdomain's "Outgoing Site Email". one.com's `mail()` only sends from that
+   address; it must equal `SENDER` in the handler. Incoming mail is unaffected
+   (MX points to Microsoft 365), so the mailbox never receives anything.
+4. Add `include:_custspf.one.com` to the domain's SPF TXT record, so Microsoft 365
+   accepts mail sent by the webspace from `noreply@balkos-service.de`:
+   `v=spf1 include:spf.protection.outlook.com include:_custspf.one.com include:_spf-e.cegedim.fr include:_spf-i.cegedim.fr -all`
+
+The handler only accepts POSTs whose `Origin` is `https://balkos-service.de` or
+`https://www.balkos-service.de`; add further origins to `ALLOWED_ORIGINS` if the
+site ever moves. Recipient and sender addresses are constants at the top of the file.
 
 ## Certificates
 

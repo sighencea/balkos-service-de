@@ -1,4 +1,5 @@
-/* Contact form: AJAX submit to Formspree, then swap to a confirmation panel.
+/* Contact form: AJAX submit to the mail endpoint (server/formular/index.php on the
+   one.com webspace), then swap to a confirmation panel.
    A form without an action URL counts as misconfigured and shows the error with the
    email fallback instead of a fake confirmation, so no enquiry is silently dropped. */
 (function () {
@@ -54,7 +55,7 @@
         showConfirm(form, wrap);
         return;
       }
-      throw new Error('Formspree responded ' + res.status);
+      throw new Error('Form endpoint responded ' + res.status);
     } catch (e) {
       err.textContent = MSG.error;
       err.hidden = false;
