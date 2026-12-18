@@ -6,21 +6,19 @@ Personalleasing, Instandhaltung, Rohrleitungsbau und Fertigung, Shutdown.
 Built with plain **HTML, CSS and JavaScript**, with no build step and no framework.
 The design system is derived from the group site `balkos-montage.com`; the accent
 colour is the Balkos SERVICE logo blue (`--accent:#007DC5`) instead of the .com orange.
-Deployed via **GitHub Pages**; currently previewed at
-`https://sighencea.github.io/balkos-service-de/`, later `www.balkos-service.de`.
+Deployed via **GitHub Pages** on the custom domain `balkos-service.de`.
 The site is German only.
 
 ## Local development
 
-Every page has `<base href="/balkos-service-de/">` and all internal paths are
-relative to it, so the site runs under the GitHub project sub-path. Partials are
-loaded with `fetch()`, so preview through a local web server started in the
-**parent folder** (the one containing `balkos-service-de/`):
+Every page has `<base href="/">` and all internal paths are relative to it, so
+the site must be served from the root of a host (as GitHub Pages does with the
+custom domain). Partials are loaded with `fetch()`, so preview through a local
+web server started in **this folder**:
 
 ```bash
-cd ..
 python -m http.server 8099
-# then open http://localhost:8099/balkos-service-de/
+# then open http://localhost:8099/
 ```
 
 ## Structure
@@ -63,14 +61,12 @@ certificate, add the PDF to `assets/docs/` and turn its row into a `dl-row` link
 ## Deployment (GitHub Pages)
 
 1. Push to the default branch; Settings → Pages → deploy from branch (root).
-2. **Preview (current):** no custom domain; the site is served at
-   `https://sighencea.github.io/balkos-service-de/`. The old site stays on `www`.
-3. **Launch:** in every `.html` file change `<base href="/balkos-service-de/">` to
-   `<base href="/">`, and add a `CNAME` file containing `www.balkos-service.de`.
-   At the DNS provider,
-   point `www` (CNAME) to `<user>.github.io` and the apex `balkos-service.de` to
-   the GitHub Pages `A`/`AAAA` records, then enable
-   "Enforce HTTPS". Canonical URLs and `sitemap.xml` already use `www`.
-4. **Launch:** remove `<meta name="robots" content="noindex, nofollow">` from every
+2. `CNAME` holds the custom domain. The `<base href="/">` in every page relies on
+   the site being served from the domain root, so a project sub-path preview
+   (`<user>.github.io/<repo>/`) no longer works without changing it back.
+   At the DNS provider, point `www` (CNAME) to `<user>.github.io` and the apex
+   `balkos-service.de` to the GitHub Pages `A`/`AAAA` records, then enable
+   "Enforce HTTPS". Canonical URLs and `sitemap.xml` use `www`.
+3. **Launch:** remove `<meta name="robots" content="noindex, nofollow">` from every
    page except `404.html` (it keeps the preview out of search engines), e.g.
    `grep -rl 'content="noindex, nofollow"' --include=*.html .`
