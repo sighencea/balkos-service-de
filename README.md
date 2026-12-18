@@ -64,9 +64,9 @@ certificate, add the PDF to `assets/docs/` and turn its row into a `dl-row` link
 2. `CNAME` holds the custom domain. The `<base href="/">` in every page relies on
    the site being served from the domain root, so a project sub-path preview
    (`<user>.github.io/<repo>/`) no longer works without changing it back.
-   At the DNS provider, point `www` (CNAME) to `<user>.github.io` and the apex
-   `balkos-service.de` to the GitHub Pages `A`/`AAAA` records, then enable
-   "Enforce HTTPS". Canonical URLs and `sitemap.xml` use `www`.
-3. **Launch:** remove `<meta name="robots" content="noindex, nofollow">` from every
-   page except `404.html` (it keeps the preview out of search engines), e.g.
-   `grep -rl 'content="noindex, nofollow"' --include=*.html .`
+   At the DNS provider, point the apex `balkos-service.de` to the GitHub Pages
+   `A`/`AAAA` records and `www` (CNAME) to `<user>.github.io`, then enable
+   "Enforce HTTPS". GitHub redirects `www` to the apex; canonical URLs,
+   `robots.txt` and `sitemap.xml` all use the apex.
+3. `404.html` is the only page with a `robots` meta tag (`noindex, follow`); all
+   other pages are indexable.

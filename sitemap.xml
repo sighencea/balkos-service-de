@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.balkos-service.de/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.balkos-service.de/leistungen/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.balkos-service.de/personalleasing/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.balkos-service.de/instandhaltung/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.balkos-service.de/rohrleitungsbau-und-fertigung/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.balkos-service.de/shutdown/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.balkos-service.de/unsere-projekte/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.balkos-service.de/unsere-zertifikate/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.balkos-service.de/kontakt/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.balkos-service.de/impressum/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.balkos-service.de/datenschutz/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://balkos-service.de/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://balkos-service.de/leistungen/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://balkos-service.de/personalleasing/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://balkos-service.de/instandhaltung/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://balkos-service.de/rohrleitungsbau-und-fertigung/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://balkos-service.de/shutdown/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://balkos-service.de/unsere-projekte/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://balkos-service.de/unsere-zertifikate/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://balkos-service.de/kontakt/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://balkos-service.de/impressum/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://balkos-service.de/datenschutz/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 </urlset>
