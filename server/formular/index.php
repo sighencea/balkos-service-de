@@ -8,7 +8,7 @@
    Kein declare(strict_types=1): one.coms mail()-Hook übergibt den fünften Parameter
    als null an die native Funktion, was im strikten Modus einen TypeError auslöst. */
 
-const RECIPIENT = 'radu.sighencea@gmail.com';
+const RECIPIENT = 'info@balkos-service.de';
 // Absender muss zur Domain gehören, damit SPF (include:_custspf.one.com) und DMARC passen.
 const SENDER = 'noreply@balkos-service.de';
 const SENDER_NAME = 'Balkos Website';
